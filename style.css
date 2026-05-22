@@ -1,0 +1,156 @@
+/* ---------------- RESET ---------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------------- DESIGN SYSTEM ---------------- */
+:root {
+    --primary: #4f46e5;
+    --text: #111827;
+    --secondary: #6b7280;
+    --bg: #f9fafb;
+}
+
+/* ---------------- BODY ---------------- */
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 20px;
+}
+
+/* ---------------- TYPOGRAPHY ---------------- */
+.h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--secondary);
+}
+
+/* ---------------- SPACING ---------------- */
+.mb-8 {
+    margin-bottom: 8px;
+}
+
+.mb-16 {
+    margin-bottom: 16px;
+}
+
+.mb-24 {
+    margin-bottom: 24px;
+}
+
+.ml-16 {
+    margin-left: 16px;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+    padding: 10px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-link {
+    margin-left: 16px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+    text-align: center;
+    margin-bottom: 60px;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+/* ---------------- BUTTON SYSTEM ---------------- */
+.btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* ---------------- FEATURES ---------------- */
+.features {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ---------------- CARD ---------------- */
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    flex: 1;
+    min-width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
